@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gradebook Explorer</title>
+
+  <link rel="stylesheet" href="../css/spreadsheet.css" />
+
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  
+  <script src="../js/gradebook.js" defer></script>
+  <script src="../js/chart.js" defer></script>
+  <script src="../js/spreadsheet.js" defer></script>
+  
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Gradebook Explorer</h1>
+    <p class="subtitle">
+      Explore a gradebook by selecting rows/columns, editing marks, and visualizing grade distributions.
+    </p>
+  </header>
+
+  <main class="layout-container">
+    <section id="table-container"></section>
+
+    <aside id="summary-panel">
+      <h2>Selection Summary</h2>
+      <p id="summary-text">No selection.</p>
+    </aside>
+
+    <section id="chart-container">
+      <p class="placeholder-text">Select a name to view the chart</p>
+    </section>
+  </main>
+</body>
+</html>
